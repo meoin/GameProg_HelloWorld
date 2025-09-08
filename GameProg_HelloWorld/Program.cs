@@ -10,7 +10,7 @@ namespace GameProg_HelloWorld
     {
         static void Main(string[] args)
         {
-            string name = "Michael";
+            string name = "PLACEHOLDER";
             string nscc_id;
             int obligatory_integer_variable = 7;
             obligatory_integer_variable -= 1;
@@ -19,19 +19,15 @@ namespace GameProg_HelloWorld
             Console.ForegroundColor = ConsoleColor.DarkGreen;
 
             Console.WriteLine("Hello World!");
-            Console.ReadKey();
-            Console.Clear();
-            Console.WriteLine("Wait your name isn't World. What's your name?:");
+            Console.WriteLine("Wait, your name isn't World... What's your name?:");
             name = Console.ReadLine();
             Console.Clear();
             Console.WriteLine("Hello " + name + "!");
-            Console.ReadKey();
-            Console.Clear();
             Console.WriteLine("What's your NSCC ID? Including the w! (please do a lower case w):");
             nscc_id = Console.ReadLine();
             if (nscc_id == Environment.UserName) { verify_name = true; }
             Console.Clear();
-            Console.WriteLine("That could be " + verify_name + "!");
+            Console.WriteLine("That's probably " + verify_name + "!");
             Console.ReadKey();
             Console.Clear();
 
@@ -50,7 +46,7 @@ namespace GameProg_HelloWorld
             Console.ReadKey();
             Console.Write(" YOWWIEEE!! ");
             Console.ReadKey();
-            Console.Write(" OWA OWA OWWW!!!");
+            Console.Write(" OW OWW OWWWW!!!");
             Console.ReadKey();
             Console.Clear();
             Console.WriteLine("ENOUGH!!! Do that again and I'll turn this whole command prompt window around. Don't test me!");
